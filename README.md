@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=7aa2f7&height=220&section=header&text=Hi%20there,%20I'm%20Azhar%20Aufa%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header Banner" />
   
@@ -9,17 +8,22 @@
 
 <br/>
 
-
-
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com/?user=rebelchain&theme=tokyonight&hide_border=true&border_radius=8" width="49%" alt="GitHub Streak" />
+| No. | Rank | Hackathon Event | Project |
+| :---: | :---: | :--- | :--- |
+| 1 | 🥉 3RD | Dev3pack Global Hackathon, Local Track (Indonesia) | [percaya](https://github.com/rebelchain/percaya) |
 
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=rebelchain&theme=tokyonight&hide_border=true&border_radius=8" width="49%" alt="GitHub Streak" />
   <img src="https://github-readme-stats-fast.vercel.app/api?username=rebelchain&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub Stats" />
 </div>
 
 ---
-
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/r3belchain/r3belchain/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
@@ -28,7 +32,7 @@
 ---
 
 <div align="center">
-  <h3> Let's Connect</h3>
+  <h3>Let's Connect</h3>
   
   <a href="mailto:azharaufa.va@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
