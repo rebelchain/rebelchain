@@ -10,26 +10,6 @@
 <br/>
 
 
-## Technologies I'm Exploring
-
-### Agentic Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/Claude_Agent_SDK-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Agent SDK"/>
-  <img src="https://img.shields.io/badge/DeepAgents-2B2D42?style=for-the-badge&logo=robot&logoColor=white" alt="DeepAgents"/>
-  <img src="https://img.shields.io/badge/Mastra-000000?style=for-the-badge&logo=robot&logoColor=white" alt="Mastra"/>
-</p>
-
-###  Core 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,express,vercel,bun,nodejs,solidity,supabase,notion,mongodb,git,linux,bash,vscode&perline=9" alt="Skill Icons" />
-  </a>
-</p>
-
----
-
-
 
 <div align="center">
 
